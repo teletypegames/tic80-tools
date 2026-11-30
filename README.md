@@ -2,6 +2,7 @@
 
 CI/CD templates for [TIC-80](https://tic80.com) (Lua) game projects.
 
+- `example-claude.md` → `CLAUDE.md` and `example-assets-readme.md` → `assets_src/README.md`: a new game's graphics are `.aseprite` sources in `assets_src/` that WarpEngine Paint exports (`warpengine-paint`, the ttg plugin's `we-game-graphics` skill); never hand-written graphics data
 - `example-makefile.make` — project Makefile: the shared targets
   (`build`, `run`, `check`, `web`, `clean`, see below) plus `minify`,
   `binaries`, `watch`, `lint`, `docs`, `import_assets`, `export_assets` and
