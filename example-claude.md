@@ -2,6 +2,17 @@
 
 A WarpEngine game (tic80). The catalog builds and publishes it from `.woodpecker.yaml`.
 
+## Catalog tags
+
+The cart header `inc/meta/meta.header.lua` holds a `-- tags:` line (`-- tags: origin=original,
+content=ai_assisted`): the named tags the catalog host declares. Set them when creating the game; a tag left out
+keeps its catalog value, and one the host does not declare is only a warning at publish. On teletypegames.org
+`origin` is `original` (the authors' own idea; a port of their own game to another machine is still original) or
+`adaptation` (a remake or adaptation of someone else's work, or a game modelled on another one, e.g. a Pong,
+Bomberman-style, Hexxagon-style or Traffic-style game); `content` is `ai_generated` (essentially all of it — code,
+graphics, music, text — made with AI), `ai_assisted` (a mix, e.g. code with AI and graphics drawn by hand) or
+`handwritten` (no AI).
+
 ## Public repository: no personal information
 
 Treat this repository as public: it may be published at any time. Take extra care that nothing personal or

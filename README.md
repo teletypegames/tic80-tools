@@ -19,7 +19,8 @@ CI/CD templates for [TIC-80](https://tic80.com) (Lua) game projects.
 - `hello/` and `warp-template.json` — the Hello World a new game starts from: *WarpEngine:
   New Game* in the toolbox (1.2.0 or later) copies `hello/inc/main.lua`, `hello/.luacheckrc`
   and `hello/hello.inc` as `<name>.inc` (the order file the Makefile and the pipeline read),
-  and writes the header `inc/meta/meta.header.lua` with your title and author.
+  and writes the header `inc/meta/meta.header.lua` with your title and author. Its `-- tags:` line holds the
+  catalog's named tags (`-- tags: origin=original, content=ai_assisted` on teletypegames.org; see `CLAUDE.md`).
 
 ## Dev container
 
