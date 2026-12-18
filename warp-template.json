@@ -6,7 +6,8 @@
     "hello/inc/main.lua": "inc/main.lua",
     "hello/hello.inc": "{name}.inc",
     "example-claude.md": "CLAUDE.md",
-    "example-assets-readme.md": "assets_src/README.md"
+    "example-assets-readme.md": "assets_src/README.md",
+    "example-paint.json": "we.paint.json"
   },
   "devcontainer": {
     "files": {
